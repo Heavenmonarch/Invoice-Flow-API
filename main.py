@@ -15,6 +15,8 @@ from app.middleware.rate_limit import RateLimitMiddleware
 from app.api.v1.router import api_router
 
 
+import utils.transport
+import utils.session
 # Logging
 
 logging.basicConfig(level=logging.INFO)
